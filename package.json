@@ -48,7 +48,7 @@
     "js-conflux-sdk": "^2.1.2"
   },
   "dependencies": {
-    "axios": "^0.35.0"
+    "axios": "^0.36.0"
   },
   "overrides": {
     "mocha": {
